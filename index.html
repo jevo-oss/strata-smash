@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Strata Smash">
+<meta name="theme-color" content="#140d09">
+<meta name="description" content="Strata Smash — an original idle mining game. Smash through the planet's layers.">
+<meta name="build" content="20261208120242">
+<link rel="manifest" href="manifest.webmanifest?v=20261208120242">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=20261208120242">
+<link rel="icon" type="image/png" href="icons/icon-192.png?v=20261208120242">
+<title>Strata Smash</title>
+<link rel="stylesheet" href="style.css?v=20261208120242">
+<script>window.SS_BUILD='20261208120242';</script>
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="row1">
+      <div id="gritBox"><span class="coin"></span><b id="grit">0</b><small id="gps"></small></div>
+      <div id="badges"></div>
+      <button id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+    <div class="row2"><span id="depthLbl">Depth 1</span><span id="pips"></span><span id="stratLbl"></span></div>
+    <div id="oreBar"></div>
+  </header>
+  <div id="stage">
+    <canvas id="cv"></canvas>
+    <div id="bossBar" class="hide"><span id="bossTxt">WARDEN</span><div class="bt"><i id="bossFill"></i></div></div>
+    <button id="fightBtn" class="hide">⚔️ Challenge the Warden</button>
+    <div id="toasts"></div>
+  </div>
+  <div id="abil"></div>
+  <nav id="tabs"></nav>
+  <section id="panel"></section>
+</div>
+<div id="modal" class="hide"><div class="card" id="modalCard"></div></div>
+<script src="core.js?v=20261208120242"></script>
+<script src="ui.js?v=20261208120242"></script>
+</body>
+</html>
